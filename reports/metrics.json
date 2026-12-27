@@ -1,0 +1,83 @@
+{
+  "data_origin": "Synthetic simulation; no insurer records.",
+  "snapshot_rows": 39600,
+  "target_horizon_days": 90,
+  "train": {
+    "start": "2024-01-01",
+    "end": "2024-10-01",
+    "n": 18000,
+    "prevalence": 0.08711111111111111
+  },
+  "validation_period": {
+    "start": "2025-02-01",
+    "end": "2025-03-01"
+  },
+  "test_period": {
+    "start": "2025-07-01",
+    "end": "2025-10-01"
+  },
+  "selection_metric": "validation average precision",
+  "selected_model": "logistic_regression",
+  "validation": {
+    "logistic_regression": {
+      "n": 3600,
+      "events": 395,
+      "prevalence": 0.10972222222222222,
+      "roc_auc": 0.762819170994688,
+      "average_precision": 0.3736657548891186,
+      "brier": 0.08416204559607618,
+      "precision_at_top_10_pct": 0.39166666666666666,
+      "recall_at_top_10_pct": 0.3569620253164557,
+      "lift_at_top_10_pct": 3.569620253164557
+    },
+    "gradient_boosting_regularized": {
+      "n": 3600,
+      "events": 395,
+      "prevalence": 0.10972222222222222,
+      "roc_auc": 0.7615841545054207,
+      "average_precision": 0.3606858705688684,
+      "brier": 0.08540751990603189,
+      "precision_at_top_10_pct": 0.4,
+      "recall_at_top_10_pct": 0.36455696202531646,
+      "lift_at_top_10_pct": 3.645569620253165
+    },
+    "gradient_boosting_shallow": {
+      "n": 3600,
+      "events": 395,
+      "prevalence": 0.10972222222222222,
+      "roc_auc": 0.7593100179703389,
+      "average_precision": 0.3626762929667829,
+      "brier": 0.08518964263497221,
+      "precision_at_top_10_pct": 0.39166666666666666,
+      "recall_at_top_10_pct": 0.3569620253164557,
+      "lift_at_top_10_pct": 3.569620253164557
+    }
+  },
+  "holdout": {
+    "n": 7200,
+    "events": 923,
+    "prevalence": 0.12819444444444444,
+    "roc_auc": 0.7518072738338093,
+    "average_precision": 0.37114808502575014,
+    "brier": 0.09853774095763129,
+    "precision_at_top_10_pct": 0.4166666666666667,
+    "recall_at_top_10_pct": 0.3250270855904659,
+    "lift_at_top_10_pct": 3.2502708559046587
+  },
+  "no_skill_holdout": {
+    "average_precision": 0.12819444444444444,
+    "roc_auc": 0.5,
+    "constant_train_rate_brier": 0.11344846913580248
+  },
+  "retention_scenario": {
+    "monthly_contact_cap": 200,
+    "contact_cost_inr": 125,
+    "gross_margin_fraction": 0.3,
+    "hypothetical_relative_lapse_reduction": 0.15,
+    "selected_total": 800,
+    "mean_selected_risk": 0.26735459484548135,
+    "selected_observed_lapses": 269,
+    "selected_scenario_net_inr": 295519.14008603996,
+    "note": "Illustrative scenario, not realized savings or a causal estimate."
+  }
+}
